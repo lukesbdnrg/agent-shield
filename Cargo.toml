@@ -1,0 +1,15 @@
+[workspace]
+members = [
+  "crates/agent-shield-core",
+  "crates/agent-shield-cli",
+  "crates/agent-shield-py",
+  "crates/agent-shield-wasm",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Luke Roach <luke@lbdnrg.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/lukesbdnrg/agent-shield"
