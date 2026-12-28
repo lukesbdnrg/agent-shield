@@ -1,0 +1,17 @@
+name: Agent-Shield
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  shield:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Agent-Shield mutation and graph checks
+        run: |
+          echo "Scaffold: cargo run --bin agent-shield -- mutate ."
+          echo "Scaffold: fail on unannotated escapes, upload SARIF, post graph diff"
+        # Full implementation lands in Sprint 3
