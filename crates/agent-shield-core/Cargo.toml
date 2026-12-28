@@ -1,0 +1,10 @@
+[package]
+name = "agent-shield-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+# serde, sha2, ed25519-dalek, etc. will be added in Sprint 1
